@@ -1,0 +1,7 @@
+<script>
+  async function mostrarMensaje() {
+    const response = await fetch("http://localhost:3000/cumple.html");
+    const data = await response.json();
+    document.getElementById("mensaje").innerText = data.message;
+  }
+</script>
